@@ -134,16 +134,3 @@ export OPENAI_API_KEY="your_api_key_here"
 
 ---
 
-## **Notes on this Fork**
-
-This version includes **small but useful improvements**:
-
-* Updated to OpenAI’s modern `gpt-4.1-mini` model
-* Fixed compatibility issues with Python 3.12
-* Improved Linux + Windows setup instructions
-* Minor reliability fixes
-
-The core logic and original design remain unchanged.
-
----
-
